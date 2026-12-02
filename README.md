@@ -64,5 +64,134 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Dockflow is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://dockflow.com/
+Dockflow provides a cloud‑based platform for ocean freight forwarders to gain end‑to‑end visibility of container shipments. The service offers real‑time tracking, alerts on free‑time, automated document handling, and integration points that feed data into TMS or ERP systems via its API. Customers can monitor bookings, rates, and operational events through a web dashboard, mobile apps, and a knowledge‑base support portal.
+
+**Areas:** Shipping · Logistics · ContainerTracking · FreightForwarding · SupplyChain
+
+## Dockflow on APIs.io
+
+Everything profiled for Dockflow is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/dockflow-com/](https://apis.io/providers/dockflow-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (4)
+
+- [Dockflow V3Document API](https://apis.io/apis/dockflow-com/dockflow-com-v3document-api/) — The V3Document API from Dockflow, for v3document.
+- [Dockflow V3Downstream API](https://apis.io/apis/dockflow-com/dockflow-com-v3downstream-api/) — The V3Downstream API from Dockflow, for v3downstream.
+- [Dockflow V3Upstream API](https://apis.io/apis/dockflow-com/dockflow-com-v3upstream-api/) — The V3Upstream API from Dockflow, for v3upstream.
+- [Dockflow Widget Search API](https://apis.io/apis/dockflow-com/dockflow-com-widgetsearch-api/) — The WidgetSearch API from Dockflow, for widgetsearch.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Dockflow Agentic Access](https://apis.io/agentic-access/dockflow-com/dockflow-com-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [DocumentUpdate](https://apis.io/schemas/dockflow-com/dockflow-com-document-update/)
+- [DocumentUpload](https://apis.io/schemas/dockflow-com/dockflow-com-document-upload/)
+- [DocumentUploadUrlRequest](https://apis.io/schemas/dockflow-com/dockflow-com-document-upload-url-request/)
+- [DownstreamTradeflow](https://apis.io/schemas/dockflow-com/dockflow-com-downstream-tradeflow/)
+- [UpstreamRecord](https://apis.io/schemas/dockflow-com/dockflow-com-upstream-record/)
+- [WidgetSearchResult](https://apis.io/schemas/dockflow-com/dockflow-com-widget-search-result/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Dockflow Com Context](https://apis.io/jsonld/dockflow-com/dockflow-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Dockflow API Rules](https://apis.io/rules/dockflow-com/dockflow-com-rules/)
+
+#### Security (4)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Dockflow Authentication](https://apis.io/security/dockflow-com/dockflow-com-authentication/)
+- [Dockflow Domain Security](https://apis.io/security/dockflow-com/dockflow-com-domain-security/)
+- [Dockflow Trust Center](https://apis.io/security/dockflow-com/dockflow-com-trust-center/)
+- [Dockflow Vulnerability Disclosure](https://apis.io/security/dockflow-com/dockflow-com-vulnerability-disclosure/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://dockflow.com/)
+- [Documentation](https://docs.dockflow.com/)
+- [API reference](https://dockflow.com/developers/)
+- [Support](https://support.dockflow.com/)
+- [Blog](https://dockflow.com/blog/)
+- [Security](https://dockflow.com/booking/security/)
+- [Compliance](https://trust.dockflow.com/)
+- [Privacy policy](https://dockflow.com/privacy-policy/)
+- [GitHub](https://github.com/Dockflow)
+- [Status](https://status.dockflow.com)
+
+## API Evangelist rating
+
+**Kin Score 51.6** — developing · rubric 0.30.0 · scored 2026-12-02
+
+| Facet | Score |
+|---|---|
+| Discoverability | 83.9 |
+| Contract quality | 64.5 |
+| Contract governance | 79.1 |
+| Operational transparency | 28.6 |
+| Developer ergonomics | 35.7 |
+| Access clarity | 21.3 |
+
+**Agent readiness 28.2** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 31.4** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/dockflow-com/](https://apis.io/providers/dockflow-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Dockflow: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/dockflow-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
