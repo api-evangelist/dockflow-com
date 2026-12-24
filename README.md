@@ -64,24 +64,44 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Dockflow provides a cloud‑based platform for ocean freight forwarders to gain end‑to‑end visibility of container shipments. The service offers real‑time tracking, alerts on free‑time, automated document handling, and integration points that feed data into TMS or ERP systems via its API. Customers can monitor bookings, rates, and operational events through a web dashboard, mobile apps, and a knowledge‑base support portal.
+Dockflow is a container visibility platform for freight forwarders, shippers and logistics teams. It tracks ocean containers from carrier, terminal and AIS data, raises free-time and demurrage alerts and handles shipment documents. Its v3 REST API sends tradeflows and documents in and reads tracking events back by polling or webhook, with official SDKs for TypeScript, Python, C#, Java and PHP and a UAT sandbox with mock tracking. Account holders create API keys in the API Console per environment and scope. Dockflow also runs a hosted MCP server for AI assistants, an embeddable tracking widget and compatibility APIs for teams migrating from ShipsGo, project44, Windward and Cargoes Flow. Pricing is not published; new customers start with a demo.
 
-**Areas:** Shipping · Logistics · ContainerTracking · FreightForwarding · SupplyChain
+**Areas:** Shipping · Logistics · Container Tracking · Freight Forwarding · Supply Chain
 
 ## Dockflow on APIs.io
 
 Everything profiled for Dockflow is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/dockflow-com/](https://apis.io/providers/dockflow-com/)** — or go straight to one of the APIs or properties below.
 
-### APIs (4)
+### APIs (18)
 
-- [Dockflow V3Document API](https://apis.io/apis/dockflow-com/dockflow-com-v3document-api/) — The V3Document API from Dockflow, for v3document.
-- [Dockflow V3Downstream API](https://apis.io/apis/dockflow-com/dockflow-com-v3downstream-api/) — The V3Downstream API from Dockflow, for v3downstream.
-- [Dockflow V3Upstream API](https://apis.io/apis/dockflow-com/dockflow-com-v3upstream-api/) — The V3Upstream API from Dockflow, for v3upstream.
-- [Dockflow Widget Search API](https://apis.io/apis/dockflow-com/dockflow-com-widgetsearch-api/) — The WidgetSearch API from Dockflow, for widgetsearch.
+- [Dockflow ShipsGo Compatibility API](https://apis.io/apis/dockflow-com/dockflow-com-shipsgo-compatibility-api/) — A compatibility API that answers in the shape of the ShipsGo API so teams migrating from ShipsGo to Dockflow container tracking can point existing…
+- [Dockflow project44 Compatibility API](https://apis.io/apis/dockflow-com/dockflow-com-project44-compatibility-api/) — A compatibility API that answers in the shape of the project44 API so teams migrating from project44 to Dockflow container tracking can point existing…
+- [Dockflow Windward Compatibility API](https://apis.io/apis/dockflow-com/dockflow-com-windward-compatibility-api/) — A compatibility API that answers in the shape of the Windward API so teams migrating from Windward to Dockflow container tracking can point existing…
+- [Dockflow Cargoes Flow Compatibility API](https://apis.io/apis/dockflow-com/dockflow-com-cargoes-flow-compatibility-api/) — A compatibility API that answers in the shape of the Cargoes Flow API so teams migrating from Cargoes Flow to Dockflow container tracking can point existing…
+- [Dockflow Documents API](https://apis.io/apis/dockflow-com/dockflow-com-documents-api/) — Upload, list, update and delete the documents attached to a tradeflow (bills of lading, invoices, packing lists, certificates). Needs the `downstream` scope.
+- [Dockflow Tradeflows API](https://apis.io/apis/dockflow-com/dockflow-com-tradeflows-api/) — Create, update and delete tradeflows: a shipment with its containers, bill of lading, booking, carrier and parties. Dockflow then tracks it. Needs the…
+- [Dockflow Upstream API](https://apis.io/apis/dockflow-com/dockflow-com-upstream-api/) — Poll the tracking data Dockflow resolved for your tradeflows: milestone events, locations, containers, shipment details and vessels, changed since a…
+- [Dockflow Widget API](https://apis.io/apis/dockflow-com/dockflow-com-widget-api/) — Search one shipment by container, bill of lading or booking number for the embeddable tracking widget. Needs the `widget` scope, which a key cannot combine…
+- [Dockflow Authorize API](https://apis.io/apis/dockflow-com/dockflow-com-authorize-api/) — The Authorize API from Dockflow, for authorize.
+- [Dockflow Callback API](https://apis.io/apis/dockflow-com/dockflow-com-callback-api/) — The Callback API from Dockflow, for callback.
+- [Dockflow Device Auth API](https://apis.io/apis/dockflow-com/dockflow-com-device-auth-api/) — The Device Auth API from Dockflow, for device auth.
+- [Dockflow Dockflow MCP Proxy API](https://apis.io/apis/dockflow-com/dockflow-com-dockflow-mcp-proxy-api/) — The Dockflow MCP Proxy API from Dockflow, for dockflow mcp proxy.
+- [Dockflow Health API](https://apis.io/apis/dockflow-com/dockflow-com-health-api/) — The Health API from Dockflow, for health.
+- [Dockflow Logout API](https://apis.io/apis/dockflow-com/dockflow-com-logout-api/) — The Logout API from Dockflow, for logout.
+- [Dockflow Public API](https://apis.io/apis/dockflow-com/dockflow-com-public-api/) — The Public API from Dockflow, for public.
+- [Dockflow Register API](https://apis.io/apis/dockflow-com/dockflow-com-register-api/) — The Register API from Dockflow, for register.
+- [Dockflow Token API](https://apis.io/apis/dockflow-com/dockflow-com-token-api/) — The Token API from Dockflow, for token.
+- [Dockflow .well Known API](https://apis.io/apis/dockflow-com/dockflow-com-well-known-api/) — The .well Known API from Dockflow, for .well known.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Dockflow Com Webhooks](https://apis.io/asyncapis/dockflow-com/dockflow-com-webhooks/)
 
 #### Agentic access (1)
 
@@ -89,7 +109,7 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Dockflow Agentic Access](https://apis.io/agentic-access/dockflow-com/dockflow-com-agentic-access/)
 
-#### JSON Schema (6)
+#### JSON Schema (8)
 
 The data models the API reads and writes.
 
@@ -97,6 +117,8 @@ The data models the API reads and writes.
 - [DocumentUpload](https://apis.io/schemas/dockflow-com/dockflow-com-document-upload/)
 - [DocumentUploadUrlRequest](https://apis.io/schemas/dockflow-com/dockflow-com-document-upload-url-request/)
 - [DownstreamTradeflow](https://apis.io/schemas/dockflow-com/dockflow-com-downstream-tradeflow/)
+- [NotifyRequest](https://apis.io/schemas/dockflow-com/dockflow-com-notify-request/)
+- [TrackRequest](https://apis.io/schemas/dockflow-com/dockflow-com-track-request/)
 - [UpstreamRecord](https://apis.io/schemas/dockflow-com/dockflow-com-upstream-record/)
 - [WidgetSearchResult](https://apis.io/schemas/dockflow-com/dockflow-com-widget-search-result/)
 
@@ -105,6 +127,15 @@ The data models the API reads and writes.
 Linked-data contexts for the provider's vocabulary.
 
 - [Dockflow Com Context](https://apis.io/jsonld/dockflow-com/dockflow-com-context/)
+
+#### Overlays (4)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Dockflow V3Document Overlay](https://apis.io/overlays/dockflow-com/dockflow-com-v3document-overlay/)
+- [Dockflow V3Downstream Overlay](https://apis.io/overlays/dockflow-com/dockflow-com-v3downstream-overlay/)
+- [Dockflow V3Upstream Overlay](https://apis.io/overlays/dockflow-com/dockflow-com-v3upstream-overlay/)
+- [Dockflow Widgetsearch Overlay](https://apis.io/overlays/dockflow-com/dockflow-com-widgetsearch-overlay/)
 
 #### Governance rules (1)
 
@@ -121,40 +152,55 @@ Authentication, trust centre, and vulnerability disclosure.
 - [Dockflow Trust Center](https://apis.io/security/dockflow-com/dockflow-com-trust-center/)
 - [Dockflow Vulnerability Disclosure](https://apis.io/security/dockflow-com/dockflow-com-vulnerability-disclosure/)
 
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Dockflow Plans Pricing](https://apis.io/plans/dockflow-com/dockflow-com-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Dockflow Rate Limits](https://apis.io/rate-limits/dockflow-com/dockflow-com-rate-limits/)
+
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://dockflow.com/)
 - [Documentation](https://docs.dockflow.com/)
-- [API reference](https://dockflow.com/developers/)
+- [Getting started](https://docs.dockflow.com/api/start/)
+- [API reference](https://docs.dockflow.com/api-reference/)
 - [Support](https://support.dockflow.com/)
+- [Changelog](https://docs.dockflow.com/api/changelog/)
 - [Blog](https://dockflow.com/blog/)
 - [Security](https://dockflow.com/booking/security/)
-- [Compliance](https://trust.dockflow.com/)
+- [Trust centre](https://dockflow.com/trust/)
+- [Terms of service](https://docs.dockflow.com/legal/general-terms/)
 - [Privacy policy](https://dockflow.com/privacy-policy/)
 - [GitHub](https://github.com/Dockflow)
 - [Status](https://status.dockflow.com)
 
 ## API Evangelist rating
 
-**Kin Score 51.6** — developing · rubric 0.30.0 · scored 2026-12-02
+**Kin Score 45.5** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 83.9 |
-| Contract quality | 64.5 |
-| Contract governance | 79.1 |
+| Contract quality | 67.8 |
+| Contract governance | 22.0 |
 | Operational transparency | 28.6 |
 | Developer ergonomics | 35.7 |
 | Access clarity | 21.3 |
 
-**Agent readiness 28.2** — agent-aware
+**Agent readiness 23.9** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
-| Agentic Access | unknown |
+| Agentic Access | derived (partial credit) |
 | Reversibility Documented | — |
 | MCP Server | documented (partial credit) |
 | Auth Clarity | bearer (partial credit) |
